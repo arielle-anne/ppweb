@@ -1,0 +1,424 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PastelPalette | Cute Digital Art</title>
+
+  <style>
+    :root {
+      --cream: #FFFDF9;
+      --pink: #FFD6E0;
+      --plum: #3D2C4D;
+    }
+
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--cream);
+      background-image:
+        radial-gradient(circle, var(--pink) 15%, transparent 16%);
+      background-size: 28px 28px;
+      color: var(--plum);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      text-align: center;
+    }
+
+    nav {
+      background-color: var(--cream);
+      border-bottom: 3px solid var(--plum);
+      padding: 15px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: var(--plum);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--plum);
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      background-color: var(--pink);
+      padding: 8px;
+      border-radius: 10px;
+    }
+
+    .hero {
+      padding: 85px 20px;
+      background-color: var(--pink);
+      border-bottom: 3px solid var(--plum);
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin: 0 auto 25px;
+      line-height: 1.7;
+    }
+
+    .hero-button {
+      display: inline-block;
+      background-color: var(--plum);
+      color: var(--cream);
+      text-decoration: none;
+      padding: 12px 25px;
+      border-radius: 25px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .hero-button:hover {
+      background-color: var(--cream);
+      color: var(--plum);
+      outline: 2px solid var(--plum);
+    }
+
+    section {
+      padding: 55px 20px;
+      scroll-margin-top: 75px;
+    }
+
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+    }
+
+    .section-intro {
+      max-width: 650px;
+      margin: 0 auto 30px;
+      line-height: 1.7;
+    }
+
+    .card-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background-color: var(--pink);
+      border: 3px solid var(--plum);
+      border-radius: 20px;
+      box-shadow: 4px 4px 0 var(--plum);
+      width: 290px;
+      padding: 25px;
+      text-align: left;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-7px);
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      margin-top: 0;
+    }
+
+    .card p {
+      line-height: 1.7;
+      margin-bottom: 0;
+    }
+
+    .card-icon {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .about {
+      background-color: var(--pink);
+      border-top: 3px solid var(--plum);
+      border-bottom: 3px solid var(--plum);
+    }
+
+    .about-content {
+      max-width: 750px;
+      margin: auto;
+      line-height: 1.8;
+    }
+
+    .tips-list {
+      max-width: 700px;
+      margin: 25px auto;
+      padding: 0;
+      list-style: none;
+      text-align: left;
+    }
+
+    .tips-list li {
+      background-color: var(--pink);
+      border: 2px solid var(--plum);
+      border-radius: 15px;
+      padding: 15px 20px;
+      margin-bottom: 15px;
+      line-height: 1.6;
+    }
+
+    footer {
+      background-color: var(--plum);
+      color: var(--cream);
+      padding: 30px 20px;
+      line-height: 1.8;
+    }
+
+    footer p {
+      margin: 5px;
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 10px;
+      }
+
+      .nav-links {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+        font-size: 0.9rem;
+      }
+
+      .hero {
+        padding: 60px 15px;
+      }
+
+      .hero h1 {
+        font-size: 2.2rem;
+      }
+
+      section h2 {
+        font-size: 1.7rem;
+      }
+
+      .card {
+        width: 100%;
+        max-width: 350px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+   <nav>
+    <div class="logo">♡ PastelPalette</div>
+
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#tools">Tools</a></li>
+      <li><a href="#tips">Tips</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero" id="home">
+    <h1>Welcome to PastelPalette ♡</h1>
+    <p>
+      Your cozy little corner for creativity!
+      Discover the wonderful world of digital art,
+      learn new techniques, and turn your imagination
+      into beautiful creations.
+    </p>
+    <a href="#about" class="hero-button">Explore More ♡</a>
+  </header>
+
+   <section id="about">
+    <h2>What is Digital Art? </h2>
+
+    <p class="section-intro">
+      Digital art is a form of creativity that uses
+      technology and digital tools to create illustrations,
+      paintings, designs, and other artworks.
+      Instead of traditional paper and paint, artists
+      use devices such as tablets, computers, and styluses.
+    </p>
+
+    <div class="card-container">
+
+      <div class="card">
+        <div class="card-icon">🖌️</div>
+        <h3>Creative Freedom</h3>
+        <p>
+          Explore different brushes, colors, textures,
+          and artistic styles. Digital art allows you
+          to experiment with your imagination.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">💻</div>
+        <h3>Easy Editing</h3>
+        <p>
+          Make changes to your artwork without starting
+          over. You can undo mistakes, resize objects,
+          and adjust colors whenever you want.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🌷</div>
+        <h3>Endless Possibilities</h3>
+        <p>
+          Create character designs, cute illustrations,
+          digital paintings, posters, stickers,
+          and even animations.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+   <section id="tools" class="about">
+    <h2>Tools for Digital Artists </h2>
+
+    <p class="section-intro">
+      You don't need expensive equipment to begin!
+      Here are some basic tools that can help you
+      start your digital art journey.
+    </p>
+
+    <div class="card-container">
+
+      <div class="card">
+        <div class="card-icon">📱</div>
+        <h3>Drawing Tablet</h3>
+        <p>
+          A tablet provides a comfortable space for
+          sketching, coloring, and creating digital
+          illustrations.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">✏️</div>
+        <h3>Digital Pen</h3>
+        <p>
+          A stylus helps you draw with greater control
+          and makes your digital strokes feel more
+          natural.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🎨</div>
+        <h3>Drawing Apps</h3>
+        <p>
+          Digital drawing applications give you access
+          to brushes, layers, color palettes, and
+          editing tools.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+   <section id="tips">
+    <h2>Beginner's Art Tips ♡</h2>
+
+    <p class="section-intro">
+      Every great artist starts somewhere!
+      Here are a few helpful tips to improve your
+      digital drawing skills.
+    </p>
+
+    <div class="card-container">
+
+      <div class="card">
+        <h3>1. Use Layers</h3>
+        <p>
+          Separate your sketch, lineart, and colors
+          into different layers. This makes editing
+          your artwork much easier.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>2. Simple Palettes</h3>
+        <p>
+          Start with two or three colors.
+          Soft pink, cream, and plum can create
+          a beautiful and consistent aesthetic.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>3. Pen Stabilization</h3>
+        <p>
+          Adjust your drawing app's stabilizer setting
+          to help smooth shaky lines and create
+          cleaner outlines.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>4. Practice Daily</h3>
+        <p>
+          Try drawing simple objects, flowers,
+          or characters every day. Small improvements
+          will help you grow as an artist.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>5. Experiment with Brushes</h3>
+        <p>
+          Try different brush styles to discover
+          interesting textures and find the ones
+          that suit your artistic style.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>6. Have Fun!</h3>
+        <p>
+          Don't worry about making everything perfect.
+          Enjoy the process and let your creativity
+          shine through every artwork.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+    <footer>
+    <p><strong>♡ PastelPalette ♡</strong></p>
+    <p>A little inspiration for every aspiring artist.</p>
+    <p>Made with love and creativity! </p>
+    <p>© 2026 PastelPalette. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
